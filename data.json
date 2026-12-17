@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-17",
   "shed": {
     "name": "Keter 1150L shed"
   },
@@ -963,6 +963,115 @@
       "spot": "Bench",
       "newUrl": "https://www.mitre10.co.nz/shop/wagner-flexio-w600-cordless-paint-sprayer-18-volt/p/2042313",
       "priceCheck": true
+    },
+    {
+      "id": "ryobi-mitre-stand",
+      "name": "universal mitre saw stand",
+      "tag": "Saw stand",
+      "brand": "Ryobi",
+      "model": null,
+      "category": "power",
+      "art": "sawstand",
+      "colour": "#C9D21F",
+      "size": "wide",
+      "paid": 25.99,
+      "newPrice": 199,
+      "newFrom": "Bunnings · Ryobi universal mitre saw stand AMS03G",
+      "newUrl": "https://www.bunnings.co.nz/ryobi-universal-mitre-saw-stand-ams03g_p0314861",
+      "power": null,
+      "includes": [],
+      "specs": [],
+      "notes": "Off sale for now.",
+      "care": [
+        {
+          "id": "bolts",
+          "text": "Check the leg locks and mounting brackets are tight",
+          "every": 180
+        }
+      ],
+      "uses": [
+        "Holding the mitre saw at bench height",
+        "Supporting long lengths of timber"
+      ],
+      "pairs": [],
+      "spot": "Off the board",
+      "board": false,
+      "priceCheck": true
+    },
+    {
+      "id": "bosch-pex12",
+      "name": "random orbital sander",
+      "tag": "PEX 12 AE",
+      "brand": "Bosch",
+      "model": "PEX 12 AE",
+      "category": "power",
+      "art": "pexsander",
+      "colour": "#0E7A4B",
+      "size": "small",
+      "paid": 11.5,
+      "newPrice": 109,
+      "newFrom": "Mitre 10 · PEX 300 AE, nearest current model",
+      "newUrl": null,
+      "power": "Corded 240V",
+      "includes": [],
+      "specs": [],
+      "notes": "Older Swiss-made green Bosch. Off sale.",
+      "care": [
+        {
+          "id": "pad",
+          "text": "Check the pad still grips the discs",
+          "every": 60
+        }
+      ],
+      "uses": [
+        "Second sander for coarse grits",
+        "Paint stripping so the Makita stays for finishing"
+      ],
+      "pairs": [],
+      "spot": "Off the board",
+      "board": false,
+      "usedValue": 40,
+      "priceCheck": true
+    },
+    {
+      "id": "wagner-flexio585",
+      "name": "Flexio 585 paint sprayer",
+      "tag": "Flexio 585",
+      "brand": "Wagner",
+      "model": "Flexio 585",
+      "category": "power",
+      "art": "sprayer",
+      "colour": "#E8B400",
+      "size": "small",
+      "paid": 20,
+      "newPrice": 235,
+      "newFrom": "Bunnings · Flexio 575, nearest current model (585 discontinued)",
+      "newUrl": "https://www.bunnings.co.nz/wagner-flexio-575-paint-sprayer_p0133012",
+      "priceCheck": true,
+      "usedValue": 80,
+      "power": "Corded 240V",
+      "includes": [],
+      "specs": [],
+      "notes": "A second Wagner, separate from the cordless sprayer.",
+      "care": [
+        {
+          "id": "clean",
+          "text": "Flush and clean the nozzle and cup straight after every job",
+          "every": 14
+        },
+        {
+          "id": "filter",
+          "text": "Check the air filter and replace it if clogged",
+          "every": 180
+        }
+      ],
+      "uses": [
+        "Walls, fences and furniture",
+        "Primer and undercoat on bigger jobs"
+      ],
+      "pairs": [],
+      "spot": "Off the board",
+      "board": false
     },
     {
       "id": "hammers",
@@ -1948,6 +2057,48 @@
       "newUrl": "https://www.bunnings.co.nz/keter-1150l-1410mm-x-820mm-elite-store-mini-shed_p0194473",
       "board": false,
       "spot": "Off the board"
+    },
+    {
+      "id": "ryobi-water-blaster",
+      "name": "water blaster",
+      "tag": "Water blaster",
+      "brand": "Ryobi",
+      "model": "RPW130SC",
+      "category": "yard",
+      "art": "waterblaster",
+      "colour": "#C9D21F",
+      "size": "small",
+      "paid": 15,
+      "newPrice": 209,
+      "newFrom": "Bunnings · Ryobi 1600W 1885 PSI pressure washer (current model)",
+      "newUrl": "https://www.bunnings.co.nz/ryobi-1600w-1885-psi-pressure-washer-with-patio-head_p0371239",
+      "power": "Corded 240V",
+      "includes": [],
+      "specs": [],
+      "notes": "Pulses (motor kicks on and off) when the trigger is released: likely a small leak or worn O-ring. Comes with the patio cleaner, hose reel and 2 lances.",
+      "care": [
+        {
+          "id": "inlet",
+          "text": "Clean the water inlet filter",
+          "every": 90
+        },
+        {
+          "id": "drain",
+          "text": "Run it dry and store it frost-free",
+          "every": 365
+        }
+      ],
+      "uses": [
+        "Decks, paths and the drive",
+        "Washing the car and trailer",
+        "Patio cleaner for paving"
+      ],
+      "pairs": [],
+      "spot": "Off the board",
+      "board": false,
+      "usedValue": 40,
+      "condition": "fair",
+      "priceCheck": true
     }
   ],
   "pricedOn": "2026-11-23"

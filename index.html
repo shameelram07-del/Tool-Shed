@@ -957,6 +957,22 @@ Object.assign(ART,{
     <rect x="28" y="50" width="12" height="14" rx="2" fill="${STEEL}"/><rect x="120" y="50" width="12" height="14" rx="2" fill="${STEEL}"/><rect x="74" y="50" width="12" height="12" rx="2" fill="${STEEL}"/><circle cx="80" cy="56" r="2" fill="${D}"/>
     <rect x="22" y="80" width="44" height="12" rx="1.6" fill="${PAPER}" opacity=".9"/><text class="x" x="26" y="89" font-family="JetBrains Mono,monospace" font-weight="800" font-size="6.6" fill="${D}">METAL</text><g class="x" fill="${d}" opacity=".6"><circle cx="110" cy="76" r="1.6"/><circle cx="96" cy="88" r="1.4"/></g>`}
 });
+Object.assign(ART,{
+  /* Ryobi electric water blaster with hose reel and lance */
+  waterblaster:c=>{const d=dk(c),l=lt(c);return gs(80,113,58)+`<path d="M12 40l46 6" stroke="${D}" stroke-width="4" stroke-linecap="round"/><path d="M4 38l10 2" stroke="${STEEL}" stroke-width="3" stroke-linecap="round"/><g class="a-air"><path d="M2 36l-6-3M2 39h-8M2 42l-6 3" stroke="#9FD6E8" stroke-width="2" stroke-linecap="round" fill="none"/></g>
+    <path d="M58 40h14v10q-8 1-12 6l-4-2z" fill="${RG}"/><path d="M62 52q-6 20 10 30q20 10 36 0" fill="none" stroke="${INK}" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="44" cy="104" r="8" fill="${INK}"/><circle class="x" cx="44" cy="104" r="3" fill="${G}"/><circle cx="116" cy="104" r="8" fill="${INK}"/><circle class="x" cx="116" cy="104" r="3" fill="${G}"/>
+    <path d="M40 56q0-10 10-10h60q10 0 10 10v42H40z" fill="${c}"/><path class="x" d="M98 46h12q10 0 10 10v42H98z" fill="${d}" opacity=".5"/><path class="x" d="M46 60v32" stroke="${l}" stroke-width="3" stroke-linecap="round"/>
+    <path d="M40 78h80v20H40z" fill="${RG}"/>${vents(50,82,3,20)}<rect x="56" y="60" width="34" height="9" rx="1.6" fill="${INK}"/><text class="x" x="73" y="67" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="7" fill="#fff">RYOBI</text>
+    <path d="M70 18h24v8H70z" fill="${RG}"/><path d="M74 26v20M90 26v20" stroke="${RG}" stroke-width="5"/><circle cx="130" cy="72" r="14" fill="${RG}"/><circle cx="130" cy="72" r="9" fill="none" stroke="${INK}" stroke-width="4" stroke-dasharray="3 2"/><circle cx="130" cy="72" r="3" fill="${c}"/>
+    <circle cx="104" cy="58" r="5" fill="${INK}"/><path class="x" d="M101 58h6" stroke="${c}" stroke-width="1.6"/>`},
+  /* Folding universal mitre saw stand */
+  sawstand:c=>{const d=dk(c),l=lt(c);return gs(80,112,70)+`<path d="M8 36h144v8H8z" fill="${RG}"/><path class="x" d="M10 37.6h140" stroke="#80868B" stroke-width="1.6"/>
+    <path d="M20 30h22v10H20zM118 30h22v10h-22z" fill="${c}"/><path d="M24 26h14v6H24zM122 26h14v6h-14z" fill="${INK}"/>
+    <path d="M44 44l-26 62M116 44l26 62M50 44l40 60M110 44l-40 60" stroke="${RG}" stroke-width="6" stroke-linecap="round"/><path class="x" d="M50 44l40 60M110 44l-40 60" stroke="#80868B" stroke-width="1.4"/>
+    <circle cx="80" cy="74" r="6" fill="${c}"/><circle cx="80" cy="74" r="2.4" fill="${INK}"/><circle cx="18" cy="106" r="7" fill="${INK}"/><circle cx="142" cy="106" r="7" fill="${INK}"/><path d="M60 108h40" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`}
+});
+ART.pexsander=c=>ART.rros(c).replace('>RYOBI<','>BOSCH<').replace('fill="#fff">BOSCH','fill="#E8E8E2">BOSCH');
 const svg=t=>`<svg viewBox="0 0 160 120" aria-hidden="true">${(ART[t.art]||ART.generic)(t.colour||'#7B7F78')}</svg>`;
 /* Tab artwork */
 const EMB={
